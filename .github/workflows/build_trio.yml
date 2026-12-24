@@ -20,7 +20,7 @@ env:
 jobs:
   # use a single runner for these sequential steps
   check_status:
-    runs-on: ubuntu-26.04
+    runs-on: sengi-basic-8-ubuntu-2404
     name: Check status to decide whether to build
     permissions:
       contents: write
