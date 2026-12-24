@@ -8,7 +8,7 @@ on:
 jobs:
   algorithm-package:
     name: Algorithm Package (swift test)
-    runs-on: xcode-27
+    runs-on: blacksmith-4vcpu-ubuntu-2604
     if: github.repository_owner == 'nightscout'
 
     steps:
@@ -69,7 +69,7 @@ jobs:
 
   test:
     name: Run Unit Tests
-    runs-on: xcode-27
+    runs-on: blacksmith-4vcpu-ubuntu-2604
     if: github.repository_owner == 'nightscout'
 
     env:
